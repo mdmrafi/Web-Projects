@@ -1,0 +1,139 @@
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #f4f7f6;
+    color: #333;
+    padding: 40px;
+}
+
+.main-container {
+    max-width: 900px;
+    margin: 0 auto 30px auto;
+    background: #fff;
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+    text-align: center;
+}
+
+h1 {
+    font-size: 32px;
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+
+h2 {
+    font-size: 24px;
+    font-weight: 500;
+    margin-bottom: 25px;
+    text-align: left;
+    color: #007bff;
+}
+
+.welcome-message {
+    font-size: 18px;
+    margin-bottom: 30px;
+}
+
+.logout-link {
+    display: block;
+    text-align: right;
+    margin-bottom: -30px;
+    font-size: 16px;
+    text-decoration: none;
+    color: #007bff;
+}
+
+.actions-container {
+    display: flex;
+    gap: 30px;
+    margin-bottom: 30px;
+}
+
+.form-section {
+    flex: 1;
+    text-align: left;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    font-size: 16px;
+    margin-bottom: 8px;
+}
+
+.form-control {
+    width: 100%;
+    padding: 12px;
+    font-size: 16px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+}
+
+.btn-action {
+    width: 100%;
+    padding: 12px;
+    font-size: 16px;
+    font-weight: 500;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    background-color: #007bff;
+    color: white;
+    transition: background-color 0.3s;
+}
+
+.btn-action:hover {
+    background-color: #0056b3;
+}
+
+.btn-secondary {
+    background-color: #6c757d;
+}
+.btn-secondary:hover {
+    background-color: #5a6268;
+}
+
+/* Styles for the pending requests table */
+.pending-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 16px;
+}
+
+.pending-table th, .pending-table td {
+    padding: 12px;
+    border: 1px solid #ddd;
+    text-align: left;
+}
+
+.pending-table th {
+    background-color: #f8f9fa;
+}
+
+.btn-approve {
+    padding: 6px 12px;
+    font-size: 14px;
+}
+
+/* Utility class to hide the container */
+.hidden {
+    display: none;
+    opacity: 0;
+    transition: opacity 0.5s ease-in-out;
+}
+/* Add this to the bottom of adminDashboard.css */
+.info-box {
+    background-color: #e9ecef;
+    border-left: 4px solid #007bff;
+    padding: 10px 15px;
+    margin-bottom: 20px;
+    border-radius: 4px;
+    font-size: 15px;
+}
+
+.info-box span {
+    color: #333;
+}

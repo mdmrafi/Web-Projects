@@ -1,0 +1,108 @@
+/* General Styling & Imports */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: #f0f2f5;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    color: #444;
+}
+
+/* Login Container (The Card) */
+.login-container {
+    background: #ffffff;
+    padding: 50px;
+    border-radius: 12px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 500px;
+    text-align: center;
+}
+
+/* Form Header */
+.form-header {
+    margin-bottom: 30px;
+}
+
+.form-header .fa-graduation-cap {
+    font-size: 54px;
+    color: #007bff;
+    margin-bottom: 10px;
+}
+
+.form-header h1 {
+    font-size: 28px;
+    font-weight: 600;
+    color: #333;
+}
+
+/* Form Elements */
+.form-group {
+    margin-bottom: 22px;
+    text-align: left;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 500;
+    font-size: 20px;
+}
+
+.form-control {
+    width: 100%;
+    padding: 14px 18px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    font-size: 20px;
+    transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+.form-control:focus {
+    outline: none;
+    border-color: #007bff;
+    box-shadow: 0 0 0 3px rgba(0, 123, 255, 0.1);
+}
+
+/* --- CORRECTED ERROR STYLES --- */
+.input-error {
+    border-color: #dc3545 !important; /* Strong red border for errors */
+}
+
+.error-message {
+    background-color: #dc3545; /* Solid red background */
+    color: #ffffff; /* White text for contrast */
+    padding: 12px;
+    border-radius: 8px;
+    margin-bottom: 20px; /* Space between message and button */
+    text-align: center;
+    font-size: 16px; /* Adjusted font size */
+    font-weight: 500;
+}
+/* --- END OF CORRECTIONS --- */
+
+
+/* Login Button */
+.btn-login {
+    width: 100%;
+    padding: 14px;
+    background: #007bff;
+    color: #ffffff;
+    border: none;
+    border-radius: 8px;
+    font-size: 20px;
+    font-weight: 800;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.btn-login:hover {
+    background: #0056b3;
+}

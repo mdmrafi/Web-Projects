@@ -1,0 +1,21 @@
+# Compiled class files
+*.class
+/bin/
+/build/
+
+# Eclipse project files
+.classpath
+.project
+.settings/
+
+# Server metadata and temporary files
+.metadata
+tmp/
+*.tmp
+
+# Packaged files
+*.jar
+*.war
+
+# Log files
+*.log
